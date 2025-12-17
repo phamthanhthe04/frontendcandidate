@@ -1,0 +1,145 @@
+/* ==================== IMPORT FROM ADD CANDIDATE ==================== */
+/* Tái sử dụng các style cơ bản từ modal-add-candidate.css */
+/* ==================== FORM LAYOUT ==================== */
+#form-edit-candidate {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ==================== FORM SECTIONS ==================== */
+.form-section-edit {
+  background-color: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-section-title-edit {
+  font-size: 16px;
+  font-weight: 600;
+  /* color: #000000; */
+  margin: 0 0 8px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+/* ==================== THÔNG TIN CƠ BẢN ==================== */
+.form-edit-infobase {
+  display: flex;
+  gap: 24px;
+}
+
+.form-edit-left {
+  flex-shrink: 0;
+}
+
+.form-edit-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ==================== FORM ROW VERTICAL (Label trên, Input dưới) ==================== */
+.form-row-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-row-vertical .form-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333333;
+  margin: 0;
+}
+.form-row-vertical .form-input,
+.form-row-vertical .form-select {
+  width: 100%;
+}
+
+/* ==================== FORM ROW HORIZONTAL (Label trái, Input phải) ==================== */
+.form-row-horizontal {
+  display: flex;
+  align-items: center;
+}
+.form-row-horizontal .form-row-label-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 150px;
+  height: 100%;
+}
+
+.form-row-horizontal .form-label-horizontal {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+}
+
+.form-row-horizontal .form-input,
+.form-row-horizontal .form-select {
+  flex: 1;
+  width: 100%;
+}
+
+/* ==================== FORM ROW SPLIT 50/50 ==================== */
+.form-row-split-edit {
+  display: flex;
+  gap: 16px;
+}
+
+.form-group-half-edit {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group-half-edit .form-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333333;
+  margin: 0;
+}
+
+.form-group-half-edit .form-input,
+.form-group-half-edit .form-select {
+  width: 100%;
+}
+
+/* ==================== FORM INPUT WITH PREFIX ==================== */
+.form-input-with-prefix {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-input-with-prefix .input-prefix {
+  font-size: 13px;
+  color: #666666;
+  white-space: nowrap;
+}
+
+.form-input-with-prefix .form-input {
+  flex: 1;
+}
+
+/* ==================== LINK ACTIONS ==================== */
+.form-link-action {
+  color: #3990ff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.form-link-action:hover {
+  color: #1e7ce8;
+}

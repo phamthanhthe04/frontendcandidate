@@ -1,0 +1,109 @@
+<!--page header-->
+<div
+  class="page-header display-flex justify-content-space-between align-items-center"
+>
+  <h1 class="page-title">Ứng viên</h1>
+  <div>
+    <button
+      class="btn btn-primary display-flex align-items-center"
+      id="btn-add-candidate"
+    >
+      <span class="btn-icon icon icon-add-candidate"></span>
+      <span>Thêm ứng viên</span>
+      <span class="btn-icon icon icon-arrow-down"></span>
+    </button>
+  </div>
+</div>
+
+<!--toolbar-->
+<div
+  class="toolbar display-flex align-items-center justify-content-space-between"
+>
+  <!--search AI-->
+  <div class="search-ai display-flex align-items-center flex">
+    <div class="search-ai-icon">
+      <button class="icon icon-hd-search" id="search-candidate-button"></button>
+    </div>
+    <input
+      class="search-ai-input"
+      id="search-candidate-input"
+      placeholder="Tìm kiếm hoặc nhờ AI trợ giúp"
+    />
+  </div>
+  <!--toolbar actions-->
+  <div class="toolbar-actions display-flex align-items-center">
+    <button class="btn-icon-only">
+      <div class="icon icon-filter" title="Bộ lọc"></div>
+    </button>
+    <button class="btn-icon-only">
+      <div class="icon icon-export"></div>
+    </button>
+    <button class="btn-icon-only">
+      <div class="icon icon-activity"></div>
+    </button>
+    <button class="btn-icon-only">
+      <div class="icon icon-settings"></div>
+    </button>
+  </div>
+</div>
+
+<!--table container-->
+<div class="table-container flex">
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th class="col-checkbox">
+          <input type="checkbox" />
+        </th>
+        <th class="col-phone">Số điện thoại</th>
+        <th class="col-source">Nguồn ứng viên</th>
+        <th class="col-name">Họ và tên</th>
+        <th class="col-email">Email</th>
+        <th class="col-campaign">Chiến dịch tuyển dụng</th>
+        <th class="col-position">Vị trí tuyển dụng</th>
+        <th class="col-job">Tin tuyển dụng</th>
+        <th class="col-status">Vòng tuyển dụng</th>
+        <th class="col-rating">Đánh giá</th>
+        <th class="col-date-applied">Ngày ứng tuyển</th>
+        <th class="col-education-level">Trình độ đào tạo</th>
+        <th class="col-education-place">Nơi đào tạo</th>
+        <th class="col-major">Chuyển ngành</th>
+        <th class="col-recent-workplace">Nơi làm việc gần đây</th>
+        <th class="col-recruiter">Nhân sự khai thác</th>
+        <th class="col-using-unit">Đơn vị sử dụng</th>
+        <th class="col-fit-profile">Phù hợp với chânn dung</th>
+        <th class="col-area">Khu vực</th>
+        <th class="col-referrer">Người giới thiệu</th>
+        <th class="col-contact-info">Thông tin tiếp cận</th>
+        <th class="col-potential-warehouse">Thuộc kho tiềm năng</th>
+      </tr>
+    </thead>
+    <tbody id="candidates-table-body">
+      <!-- Candidate rows will be dynamically inserted here -->
+    </tbody>
+  </table>
+</div>
+
+<!--pagination-->
+<div
+  class="pagination display-flex justify-content-space-between align-items-center"
+>
+  <div class="pagination-info">Tổng: <strong>5383</strong> bản ghi</div>
+  <div class="pagination-controls display-flex align-items-center">
+    <span>Số bản ghi/trang</span>
+    <select class="pagination-select">
+      <option value="25">25</option>
+      <option value="50">50</option>
+      <option value="100">100</option>
+    </select>
+    <span class="pagination-range">1 - 25 bản ghi</span>
+    <button class="btn-pagination" disabled>
+      <span>&lt;</span>
+    </button>
+    <button class="btn-pagination">
+      <span>&gt;</span>
+    </button>
+  </div>
+</div>
+<!-- Modal container -->
+<div id="modal-container"></div>

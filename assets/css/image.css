@@ -1,0 +1,27 @@
+.img-hd-background {
+  background-image: url('/assets/images/navbar-bg-noel.ff04816e6511986f.svg');
+  background-position: left;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.img-hd-logo-recruitment {
+  background-image: url('/assets/images/logo-recruitment-new.d56a0096f9a2229b.svg');
+  width: 32px;
+  height: 32px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.img-sb-background {
+  background-image: url('/assets/images/event-sidebar.86fc6daf7938e471.svg');
+  background-position: bottom left;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+.img-hd-avatar {
+  background-image: url('/assets/images/avatar.png');
+  width: 32px;
+  height: 32px;
+  background-size: contain;
+  border-radius: 50%;
+  background-repeat: no-repeat;
+}

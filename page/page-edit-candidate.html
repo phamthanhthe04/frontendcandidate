@@ -1,0 +1,394 @@
+<!-- Modal Chỉnh sửa ứng viên -->
+<div class="modal-overlay" id="modal-edit-candidate">
+  <div class="modal-container">
+    <!-- Modal Header -->
+    <div class="modal-header">
+      <h2 class="modal-title">Chỉnh sửa thông tin ứng viên</h2>
+      <button class="modal-close" id="btn-close-modal-edit">
+        <span class="icon icon-close"></span>
+      </button>
+    </div>
+
+    <!-- Modal Body -->
+    <div class="modal-body">
+      <form id="form-edit-candidate">
+        <!-- ========== THÔNG TIN CƠ BẢN ========== -->
+        <div class="form-section-edit">
+          <div class="form-edit-infobase">
+            <!-- Avatar bên trái -->
+            <div class="form-edit-left">
+              <div class="form-row-avatar">
+                <input
+                  type="file"
+                  id="avatar-upload-input-edit"
+                  accept="image/*"
+                  style="display: none"
+                />
+                <button
+                  type="button"
+                  class="btn-avatar-upload"
+                  id="btn-avatar-upload-edit"
+                  title="Click để tải ảnh lên"
+                >
+                  <img
+                    src=""
+                    id="avatar-preview-image-edit"
+                    alt="Avatar"
+                    class="avatar-image"
+                  />
+                  <span
+                    class="avatar-placeholder-text"
+                    id="avatar-placeholder-text-edit"
+                  >
+                    Tải ảnh lên
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Form fields bên phải -->
+            <div class="form-edit-right">
+              <!-- Họ và tên - Vertical -->
+              <div class="form-row-vertical">
+                <label class="form-label">
+                  Họ và tên <span class="required-star">*</span>
+                </label>
+                <input
+                  type="text"
+                  class="form-input"
+                  placeholder="Nhập họ và tên"
+                  name="fullName"
+                  required
+                />
+              </div>
+
+              <!-- Ngày sinh & Giới tính - Split 50/50 -->
+              <div class="form-row-split-edit">
+                <div class="form-group-half-edit">
+                  <label class="form-label">Ngày sinh</label>
+                  <input type="date" name="dateOfBirth" class="form-input" />
+                </div>
+                <div class="form-group-half-edit">
+                  <label class="form-label">Giới tính</label>
+                  <select name="gender" class="form-select">
+                    <option value="">Chọn giới tính</option>
+                    <option value="male">Nam</option>
+                    <option value="female">Nữ</option>
+                    <option value="other">Khác</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Nguồn ứng viên & Ngày ứng tuyển - Split 50/50 -->
+              <div class="form-row-split-edit">
+                <div class="form-group-half-edit">
+                  <label class="form-label">Nguồn ứng viên</label>
+                  <select name="source" class="form-select">
+                    <option value="">Chọn nguồn ứng viên</option>
+                  </select>
+                </div>
+                <div class="form-group-half-edit">
+                  <label class="form-label">
+                    Ngày ứng tuyển <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="date"
+                    name="dateApplied"
+                    class="form-input"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Khu vực - Vertical -->
+              <div class="form-row-vertical">
+                <label class="form-label">Khu vực</label>
+                <select name="area" class="form-select">
+                  <option value="">Chọn khu vực</option>
+                </select>
+              </div>
+
+              <!-- Nhân sự khai thác - Vertical -->
+              <div class="form-row-vertical">
+                <label class="form-label">Nhân sự khai thác</label>
+                <select name="recruiter" class="form-select">
+                  <option value="">Chọn nhân sự khai thác</option>
+                </select>
+              </div>
+
+              <!-- Cộng tác viên - Vertical -->
+              <div class="form-row-vertical">
+                <label class="form-label">Cộng tác viên</label>
+                <select name="collaborator" class="form-select">
+                  <option value="">Chọn cộng tác viên</option>
+                </select>
+              </div>
+
+              <a href="#" class="form-link-action">+ Thêm người giới thiệu</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== THÔNG TIN LIÊN HỆ ========== -->
+        <div class="form-section-edit">
+          <h3 class="form-section-title-edit">THÔNG TIN LIÊN HỆ</h3>
+
+          <!-- Số điện thoại -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <div class="icon icon-edit-candidate icon-phone-number"></div>
+              <label class="form-label-horizontal">Số điện thoại</label>
+            </div>
+            <input
+              type="tel"
+              name="phone"
+              class="form-input"
+              placeholder="Nhập số điện thoại"
+            />
+          </div>
+
+          <!-- Email -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <div class="icon icon-edit-candidate icon-email"></div>
+              <label class="form-label-horizontal">Email</label>
+            </div>
+            <input
+              type="email"
+              name="email"
+              class="form-input"
+              placeholder="Nhập email"
+            />
+          </div>
+
+          <!-- Địa chỉ -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <div class="icon icon-edit-candidate icon-address"></div>
+              <label class="form-label-horizontal">Địa chỉ</label>
+            </div>
+            <input
+              type="text"
+              name="address"
+              class="form-input"
+              placeholder="Nhập địa chỉ"
+            />
+          </div>
+
+          <!-- Skype -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <div class="icon icon-edit-candidate icon-skype"></div>
+              <label class="form-label-horizontal">Skype</label>
+            </div>
+            <div class="form-input-with-prefix">
+              <input
+                type="text"
+                name="skype"
+                class="form-input"
+                placeholder="Tên hiển thị"
+              />
+              <span class="input-prefix">live:</span>
+            </div>
+          </div>
+
+          <!-- Facebook -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <div class="icon icon-edit-candidate icon-facebook"></div>
+              <label class="form-label-horizontal">Facebook</label>
+            </div>
+            <input
+              type="text"
+              name="facebook"
+              class="form-input"
+              placeholder="Nhập link Facebook"
+            />
+          </div>
+
+          <!-- Zalo -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <div class="icon icon-edit-candidate icon-zalo"></div>
+              <label class="form-label-horizontal">Zalo</label>
+            </div>
+            <input
+              type="text"
+              name="zalo"
+              class="form-input"
+              placeholder="Nhập Zalo"
+            />
+          </div>
+
+          <!-- Liên kết khác -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <div class="icon icon-edit-candidate icon-linker-other"></div>
+              <label class="form-label-horizontal">Liên kết khác</label>
+            </div>
+            <input
+              type="text"
+              name="otherLink"
+              class="form-input"
+              placeholder="Nhập liên kết khác"
+            />
+          </div>
+
+          <a href="#" class="form-link-action">+ Thêm đường dẫn</a>
+        </div>
+
+        <!-- ========== HỌC VẤN ========== -->
+        <div class="form-section-edit">
+          <h3 class="form-section-title-edit">HỌC VẤN</h3>
+
+          <!-- Trình độ đào tạo -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Trình độ đào tạo</label>
+            </div>
+            <input
+              type="text"
+              name="educationLevel"
+              class="form-input"
+              placeholder="Nhập trình độ đào tạo"
+              list="education-levels-edit"
+            />
+            <datalist id="education-levels-edit"> </datalist>
+          </div>
+
+          <!-- Nơi đào tạo -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Nơi đào tạo</label>
+            </div>
+            <input
+              type="text"
+              name="educationPlace"
+              class="form-input"
+              placeholder="Nhập nơi đào tạo"
+            />
+          </div>
+
+          <!-- Chuyên ngành -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Chuyên ngành</label>
+            </div>
+            <input
+              type="text"
+              name="major"
+              class="form-input"
+              placeholder="Nhập chuyên ngành"
+            />
+          </div>
+
+          <a href="#" class="form-link-action">+ Thêm học vấn</a>
+        </div>
+
+        <!-- ========== KINH NGHIỆM LÀM VIỆC ========== -->
+        <div class="form-section-edit">
+          <h3 class="form-section-title-edit">KINH NGHIỆM LÀM VIỆC</h3>
+
+          <!-- Nơi làm việc gần đây -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Nơi làm việc gần đây</label>
+            </div>
+            <input
+              type="text"
+              name="recentWorkplace"
+              class="form-input"
+              placeholder="Nhập nơi làm việc gần đây"
+            />
+          </div>
+
+          <a href="#" class="form-link-action">+ Thêm kinh nghiệm làm việc</a>
+
+          <!-- Nơi làm việc -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Nơi làm việc</label>
+            </div>
+            <input
+              type="text"
+              name="workplace"
+              class="form-input"
+              placeholder="Nhập nơi làm việc"
+            />
+          </div>
+
+          <!-- Thời gian -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Thời gian</label>
+            </div>
+            <div style="display: flex; gap: 8px; flex: 1">
+              <input
+                type="month"
+                name="workStartDate"
+                class="form-input"
+                placeholder="MM/yyyy"
+              />
+              <span style="align-self: center">-</span>
+              <input
+                type="month"
+                name="workEndDate"
+                class="form-input"
+                placeholder="MM/yyyy"
+              />
+            </div>
+          </div>
+
+          <!-- Vị trí công việc -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Vị trí công việc</label>
+            </div>
+            <input
+              type="text"
+              name="jobPosition"
+              class="form-input"
+              placeholder="Nhập vị trí công việc"
+            />
+          </div>
+
+          <!-- Mô tả công việc -->
+          <div class="form-row-horizontal">
+            <div class="form-row-label-left">
+              <span class="icon-circle-edit"></span>
+              <label class="form-label-horizontal">Mô tả công việc</label>
+            </div>
+            <textarea
+              name="jobDescription"
+              class="form-input"
+              placeholder="Nhập mô tả công việc"
+              rows="4"
+              style="resize: vertical; padding: 8px 12px"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- ========== TRƯỜNG TÙY CHỈNH ========== -->
+        <div class="form-section-edit">
+          <h3 class="form-section-title-edit">TRƯỜNG TÙY CHỈNH</h3>
+          <a href="#" class="form-link-action">+ Thêm trường tùy chỉnh</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- Modal Footer -->
+    <div class="modal-footer">
+      <button type="button" class="btn btn-cancel" id="btn-cancel-edit">
+        Hủy
+      </button>
+      <button type="submit" class="btn btn-save" id="btn-save-edit">Lưu</button>
+    </div>
+  </div>
+</div>
